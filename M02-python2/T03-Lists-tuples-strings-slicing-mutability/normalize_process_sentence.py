@@ -1,0 +1,16 @@
+sentence = input()
+cleaned = sentence.strip()
+lowered = cleaned.lower()
+normalized = lowered.replace('.','')
+words = normalized.split()
+slug = '-'.join(words)
+
+uppercase_sentence = normalized.upper()
+search_index = normalized.find('python')
+
+print(f"Cleaned: {cleaned}")
+print(f"Normalized: {normalized}")
+print(f"Words: {words}")
+print(f"Slug: {slug}")
+print(f"Uppercase: {uppercase_sentence}")
+print(f"Python Position: {search_index}")
